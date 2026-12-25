@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>
+if(/^#(?:access_token|error|error_code)=/.test(location.hash)){
+  const fragment=location.hash
+  history.replaceState(null,'','/')
+  location.replace('/auth/confirm/'+fragment)
+}
+</script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Music 4 Mental Health</title>
@@ -40,7 +47,7 @@
           We merge music, fitness, and community to help people regulate emotions, rebuild confidence,
           and find purpose again.
         </p>
-        <p><a class="btn ghost" href="/app/">Try the free Android app</a></p>
+        <p><a class="btn ghost" href="/app/">Try the free Android app</a></p><p><a href="/join/">Member sign-in</a></p>
         <div class="cta">
           <a class="btn primary" href="#donate">Donate</a>
           <a class="btn ghost" href="#programs">See Programs</a>

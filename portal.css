@@ -14,3 +14,11 @@ input{display:block;width:100%;border:1px solid}
 :focus-visible{outline:4px solid #a73a10;outline-offset:4px}
 li,summary{padding:.4rem}
 footer{margin-top:3rem}
+.account [role=status]{margin-top:0}
+.account label{font-weight:650}
+.account input{margin-bottom:1rem;font-weight:400}
+.account small{display:block;margin-top:1rem;color:#40575a}
+.secondary{color:#075451;background:#eefdfb;box-shadow:inset 0 0 0 2px #075451}
+.pilot{display:flex;align-items:center;gap:1.3rem}
+.pilot h2{margin:0}
+@media(max-width:32rem){.pilot{display:block}.pilot img{width:68px}.account button{width:100%;margin-bottom:1rem}nav{gap:.65rem}}
