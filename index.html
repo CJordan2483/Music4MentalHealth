@@ -1,195 +1,133 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<script>
-if(/^#(?:access_token|error|error_code)=/.test(location.hash)){
-  const fragment=location.hash
-  history.replaceState(null,'','/')
-  location.replace('/auth/confirm/'+fragment)
-}
-</script>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Music 4 Mental Health</title>
-  <meta name="description" content="Healing through sound, strength, and community. Music 4 Mental Health merges music, fitness, and mentorship to rebuild confidence and purpose." />
-  <meta property="og:title" content="Music 4 Mental Health" />
-  <meta property="og:description" content="Healing through sound, strength, and community." />
-  <meta property="og:image" content="images/M4MH_Logo.png" />
-  <meta property="og:type" content="website" />
-  <link rel="stylesheet" href="style.css?v=2" />
-</head>
-<body>
-
-<header class="site-header">
-  <div class="container nav">
-    <a class="brand" href="/">
-      <img src="images/M4MH_Logo.png" alt="M4MH logo" />
-      <span>MUSIC 4 MENTAL HEALTH</span>
-    </a>
-    <nav class="menu">
-      <a href="#mission">Mission</a>
-      <a href="#programs">Programs</a>
-      <a href="#donate">Donate</a>
-      <a href="/app/">Android app</a><a href="#join">Updates</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="container hero-inner">
-      <div class="hero-text">
-        <h1>Healing Through <span class="accent">Sound</span> & <span class="accent">Strength</span>.</h1>
-        <p class="lead">
-          We merge music, fitness, and community to help people regulate emotions, rebuild confidence,
-          and find purpose again.
-        </p>
-        <p><a class="btn ghost" href="/app/">Try the free Android app</a></p><p><a href="/join/">Member sign-in</a></p>
-        <div class="cta">
-          <a class="btn primary" href="#donate">Donate</a>
-          <a class="btn ghost" href="#programs">See Programs</a>
-        </div>
-      </div>
-
-      <div class="hero-art card card-float">
-        <img src="images/M4MH_Logo2.png" alt="Phoenix treble clef artwork" />
-      </div>
-    </div>
-  </section>
-
-  <!-- MISSION -->
-  <section id="mission" class="section">
-    <div class="container">
-      <div class="section-head">
-        <h2>Our Mission</h2>
-        <p>
-          Music 4 Mental Health uses rhythm, movement, and mentorship to turn stress into structure and survival into growth.
-        </p>
-      </div>
-
-      <div class="grid pillars">
-        <article class="card">
-          <h3>Music Therapy-Inspired</h3>
-          <p>Guided jam sessions, songwriting, and listening practices that regulate the nervous system and rebuild identity.</p>
-        </article>
-        <article class="card">
-          <h3>Fitness & Breathwork</h3>
-          <p>Strength circuits, breath ladders, and micro-wins that anchor daily routines and confidence.</p>
-        </article>
-        <article class="card">
-          <h3>Mentorship & Community</h3>
-          <p>Peer mentors with lived experience, performance confidence labs, and supportive circles that stick.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- PROGRAMS -->
-  <section id="programs" class="section subtle">
-    <div class="container">
-      <div class="section-head">
-        <h2>Programs</h2>
-        <p>Start simple. Build momentum. Grow together.</p>
-      </div>
-
-      <div class="grid programs">
-        <article class="card">
-          <h4>Jam Sessions</h4>
-          <p>Low-pressure group music with regulation tools baked in: tempo breathing, call-and-response, flow.</p>
-        </article>
-        <article class="card">
-          <h4>Performance Confidence Lab</h4>
-          <p>ERP-style exposure to stage nerves. Short sets, supportive reps, instant feedback.</p>
-        </article>
-        <article class="card">
-          <h4>The Iron Room</h4>
-          <p>Strength + conditioning with short, repeatable workouts that rebuild agency fast.</p>
-        </article>
-        <article class="card">
-          <h4>Youth After-School</h4>
-          <p>Rhythm games, recording basics, and resilience skills for kids and teens.</p>
-        </article>
-        <article class="card">
-          <h4>Recovery Mentors</h4>
-          <p>1-to-1 and small-group mentorship with people who’ve walked the path and kept going.</p>
-        </article>
-        <article class="card">
-          <h4>Workshops & Events</h4>
-          <p>Songwriting circles, open mics, fitness clinics, and “music as medicine” talks.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- DONATE -->
-  <section id="donate" class="section donate">
-    <div class="container">
-      <div class="section-head">
-        <h2>Fuel The Mission</h2>
-        <p>Your support keeps sessions running, covers space & gear, and funds scholarships.</p>
-      </div>
-
-      <div class="donate-block card">
-        <a class="btn primary wide" target="_blank" href="https://paypal.me/cj248324">⚡ Donate via PayPal</a>
-        <div class="quick-buttons">
-          <a class="btn chip" target="_blank" href="https://paypal.me/cj248324/10">$10</a>
-          <a class="btn chip" target="_blank" href="https://paypal.me/cj248324/25">$25</a>
-          <a class="btn chip" target="_blank" href="https://paypal.me/cj248324/50">$50</a>
-          <a class="btn chip" target="_blank" href="https://paypal.me/cj248324/100">$100</a>
-          <a class="btn chip" target="_blank" href="https://paypal.me/cj248324">Custom</a>
-        </div>
-        <p class="muted">Venmo & Cash App options coming soon.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- JOIN -->
-  <section id="join" class="section subtle">
-    <div class="container">
-      <div class="section-head">
-        <h2>Join The Movement</h2>
-        <p>Get program updates, events, and volunteer opportunities.</p>
-      </div>
-
-      <!-- Temporary list capture; swap with Buttondown embed later -->
-      <form action="https://formspree.io/f/mblqjvvy" method="POST" class="subscribe-form card">
-        <div class="subscribe-row">
-          <input type="email" name="email" placeholder="you@example.com" required />
-          <button class="btn primary" type="submit">Subscribe</button>
-        </div>
-        <input type="hidden" name="_subject" value="New subscriber for M4MH" />
-        <input type="hidden" name="source" value="M4MH Site" />
-      </form>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact" class="section">
-    <div class="container">
-      <div class="section-head">
-        <h2>Contact</h2>
-        <p>Partnerships, space donations, gear, coaching, or press. Let’s talk!</p>
-      </div>
-      <div class="card contact-card">
-        <p>📧 <a href="mailto:music4mentalhealth2015@gmail.com">Music4MentalHealth2015@gmail.com</a></p>
-      </div>
-    </div>
-  </section>
-
-</main>
-
-<footer class="site-footer">
-  <div class="container">
-    <p>© <span id="y"></span> Music 4 Mental Health • Built for the ones who refuse to stay down.</p>
-    <p>📧 <a href="mailto:music4mentalhealth2015@gmail.com">Contact – Music4MentalHealth2015@gmail.com</a></p>
-  </div>
-</footer>
-
-<script>
-  document.getElementById('y').textContent = new Date().getFullYear();
-</script>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action https://formspree.io; object-src 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer"><script src="/handoff.js"></script>
+<title>Music 4 Mental Health · Music 4 Mental Health Foundation</title><link rel="stylesheet" href="/phoenix.css"><script defer src="/tour.js"></script></head>
+<body><svg xmlns="http://www.w3.org/2000/svg" class="icon-paints" aria-hidden="true" width="0" height="0">
+<defs>
+  <linearGradient id="lagoon" x2=".24" y2="1">
+    <stop stop-color="#defffb"/><stop offset=".32" stop-color="#50f0d7"/><stop offset=".7" stop-color="#02b6b9"/><stop offset="1" stop-color="#007789"/>
+  </linearGradient>
+  <linearGradient id="sun" x2=".18" y2="1">
+    <stop stop-color="#fffcd4"/><stop offset=".3" stop-color="#ffdf64"/><stop offset=".72" stop-color="#ffae13"/><stop offset="1" stop-color="#eb5b0b"/>
+  </linearGradient>
+  <linearGradient id="ember" x2=".35" y2="1">
+    <stop stop-color="#ffdb89"/><stop offset=".33" stop-color="#ff8641"/><stop offset=".77" stop-color="#f1431e"/><stop offset="1" stop-color="#b62419"/>
+  </linearGradient>
+  <radialGradient id="ruby" cx=".3" cy=".15" r=".95">
+    <stop stop-color="#ffba88"/><stop offset=".38" stop-color="#ff5746"/><stop offset=".77" stop-color="#ec1937"/><stop offset="1" stop-color="#a00937"/>
+  </radialGradient>
+  <linearGradient id="pearl" x2=".4" y2="1">
+    <stop stop-color="white"/><stop offset=".5" stop-color="#fff6d4"/><stop offset="1" stop-color="#eca456"/>
+  </linearGradient>
+  <linearGradient id="glass" x2=".4" y2="1">
+    <stop stop-color="#127f96"/><stop offset=".65" stop-color="#004b67"/><stop offset="1" stop-color="#001c33"/>
+  </linearGradient>
+  <g id="heart-shape">
+    <path fill="url(#ruby)" stroke="#9c1531" stroke-width="1.6" d="M24 44C18 40 2 29 2 16A12 12 0 0 1 24 9 12 12 0 0 1 46 16C46 29 30 40 24 44Z"/>
+    <path fill="#ffceac" opacity=".65" d="M5 18Q3 8 14 6Q22 6 24 14Q28 5 35 6Q43 7 44 15Q25 21 5 18"/>
+    <path stroke="white" stroke-width="3.5" fill="none" d="M8 14Q9 10 14 9"/>
+  </g>
+  <symbol id="pf-home" viewBox="0 0 48 48">
+    <path fill="#006171" d="M8 19h32v22q0 4-4 4H12q-4 0-4-4Z"/>
+    <path fill="url(#pearl)" stroke="#aa530c" stroke-width="1.5" d="M8 20 24 6l16 14v19q0 3-3 3H11q-3 0-3-3Z"/>
+    <path fill="url(#sun)" stroke="#99511b" d="M32 6h7v13h-7Z"/>
+    <path fill="url(#ember)" stroke="#983417" stroke-width="1.5" d="M2 20 21 4q3-3 6 0l19 16q2 3-3 6L24 11 5 26Q0 24 2 20"/>
+    <path fill="none" stroke="#fff1ab" stroke-width="2" d="M5 20 23 5h2l16 13"/>
+    <path fill="url(#lagoon)" stroke="#005060" stroke-width="1.8" d="M18 43V31a6 6 0 0 1 12 0v12Z"/>
+    <circle cx="26" cy="35" r="1.6" fill="#003044"/>
+  </symbol>
+  <symbol id="pf-grid" viewBox="0 0 48 48">
+    <g stroke="#004050" stroke-width="1.3">
+      <rect x="2" y="2" width="21" height="21" rx="6" fill="url(#sun)"/>
+      <rect x="25" y="2" width="21" height="21" rx="6" fill="url(#lagoon)"/>
+      <rect x="2" y="25" width="21" height="21" rx="6" fill="url(#lagoon)"/>
+      <rect x="25" y="25" width="21" height="21" rx="6" fill="url(#ember)"/>
+    </g>
+    <path fill="none" stroke="#fff" stroke-width="2.4" opacity=".9" d="M6 10Q6 6 11 6M29 10Q29 6 34 6M6 33Q6 29 11 29M29 33Q29 29 34 29"/>
+  </symbol>
+  <symbol id="pf-phone" viewBox="0 0 48 48">
+    <g transform="rotate(10 24 24)">
+      <rect x="8" y="2" width="32" height="45" rx="7" fill="#007178"/>
+      <rect x="8" y="1" width="31" height="44" rx="7" fill="url(#lagoon)" stroke="#cefff9" stroke-width="1.4"/>
+      <rect x="11" y="4" width="25" height="37" rx="4" fill="url(#glass)"/>
+      <path fill="#ffffff38" d="M11 27V9q0-5 4-5h20Z"/>
+      <path fill="url(#sun)" d="M23 12l10-2v7l-6 1v11c0 8-14 9-14 2 0-4 5-7 10-6Z"/>
+      <path stroke="white" stroke-width="1.8" d="M20 38h7"/>
+    </g>
+  </symbol>
+  <symbol id="pf-mind" viewBox="0 0 48 48">
+    <use href="#heart-shape"/>
+    <path d="M3 23h11l5-7 6 15 5-11 3 3h12" fill="none" stroke="#fffbe5" stroke-width="3.8"/>
+  </symbol>
+  <symbol id="pf-heart" viewBox="0 0 48 48"><use href="#heart-shape"/></symbol>
+  <g id="member-bust">
+    <path fill="url(#lagoon)" stroke="#005465" stroke-width="1.5" d="M2 40Q3 25 19 25T36 40Q36 45 19 45T2 40Z"/>
+    <path fill="none" stroke="#caffff" stroke-width="2.5" d="M6 37Q8 31 14 30"/>
+    <circle cx="19" cy="13" r="11" fill="url(#sun)" stroke="#a45106" stroke-width="1.2"/>
+    <path d="M12 11Q13 6 19 6" fill="none" stroke="white" stroke-width="2.5"/>
+  </g>
+  <symbol id="pf-account" viewBox="0 0 48 48">
+    <use href="#member-bust"/>
+    <circle cx="36" cy="34" r="11" fill="url(#sun)" stroke="#603909" stroke-width="1.4"/>
+    <path d="M36 28v12m-6-6h12" stroke="#003747" stroke-width="4"/>
+  </symbol>
+  <symbol id="pf-people" viewBox="0 0 48 48">
+    <use href="#member-bust" transform="translate(19 6) scale(.8)"/>
+    <use href="#member-bust" transform="translate(0 3) scale(.93)"/>
+  </symbol>
+  <symbol id="pf-music" viewBox="0 0 48 48">
+    <path fill="url(#sun)" stroke="#803600" stroke-width="1.5" d="M14 9 44 2v29c0 10-18 13-18 4 0-6 8-10 13-8V14l-20 5v17c0 11-18 13-18 5 0-7 8-10 13-9Z"/>
+    <path stroke="#fffccd" stroke-width="2" d="M17 11 41 5M5 39l4-3m21-3 4-3"/>
+  </symbol>
+  <symbol id="pf-fitness" viewBox="0 0 48 48">
+    <g transform="rotate(-34 24 24)" stroke="#002c40" stroke-width="1.4">
+      <rect x="1" y="20" width="46" height="8" rx="3" fill="url(#pearl)"/>
+      <rect x="4" y="14" width="7" height="20" rx="3" fill="url(#glass)"/>
+      <rect x="37" y="14" width="7" height="20" rx="3" fill="url(#glass)"/>
+      <rect x="10" y="8" width="9" height="32" rx="4" fill="url(#lagoon)"/>
+      <rect x="29" y="8" width="9" height="32" rx="4" fill="url(#lagoon)"/>
+    </g>
+  </symbol>
+  <symbol id="pf-menu" viewBox="0 0 48 48">
+    <rect x="3" y="5" width="42" height="9" rx="4" fill="url(#sun)"/>
+    <rect x="3" y="20" width="42" height="9" rx="4" fill="url(#lagoon)"/>
+    <rect x="3" y="35" width="42" height="9" rx="4" fill="url(#sun)"/>
+  </symbol>
+  <symbol id="pf-close" viewBox="0 0 48 48">
+    <g transform="rotate(45 24 24)"><rect x="3" y="19" width="42" height="10" rx="5" fill="url(#sun)"/><rect x="19" y="3" width="10" height="42" rx="5" fill="url(#sun)"/></g>
+  </symbol>
+  <symbol id="pf-arrow" viewBox="0 0 48 48">
+    <path fill="currentColor" d="M4 20h25l-9-9 6-6 19 19-19 19-6-6 9-9H4Z"/>
+  </symbol>
+</defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="/" aria-label="Music 4 Mental Health Foundation home">
+  <span class="crest"><img src="/images/M4MH_Logo2.png" alt=""></span>
+  <span class="lettering"><img src="/images/M4MH_Lettering.PNG" alt="Music 4 Mental Health"><small>Foundation</small></span>
+</a>
+<button class="menu" aria-expanded="false" aria-controls="navigation"><svg class="gem gem-menu" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-menu"/></svg><svg class="gem gem-close" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-close"/></svg><span>Menu</span></button>
+<nav id="navigation" aria-label="Main">
+  <a href="/" aria-current="page"><svg class="gem gem-home" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-home"/></svg><span>Home</span></a><a href="/programs/"><svg class="gem gem-grid" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-grid"/></svg><span>Programs</span></a><a href="/app/"><svg class="gem gem-phone" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-phone"/></svg><span>Android app</span></a><a href="/support/"><svg class="gem gem-mind" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-mind"/></svg><span>Support</span></a><a href="/join/"><svg class="gem gem-account" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-account"/></svg><span>Account</span></a>
+  <a href="/donate/" class="give"><svg class="gem gem-heart" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-heart"/></svg> Donate</a>
+</nav></div></header>
+<main class="wrap" id="main">
+<div class="hero"><div><div class="over">Music · Fitness · Community</div>
+<h1>Healing Through <em>Sound</em> &amp; <em>Strength.</em></h1>
+<p class="intro">We merge music, fitness, and community to help people regulate emotions, rebuild confidence, and find purpose again.</p>
+<div class="actions"><a class="cta " href="#programs"><i><svg class="gem gem-grid" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-grid"/></svg></i>See programs<svg class="gem gem-arrow" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-arrow"/></svg></a><a class="cta gold" href="/donate/"><i><svg class="gem gem-heart" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-heart"/></svg></i>Donate<svg class="gem gem-arrow" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-arrow"/></svg></a></div>
+<p><a href="#mission">Our mission</a> · <a href="#join">Updates</a> · <a href="#contact">Contact</a></p>
+<a class="under" href="/join/">Create an account or sign in →</a></div>
+<img class="poster" src="/images/M4MH_Logo2.png" alt="Music 4 Mental Health phoenix and treble clef"></div>
+<section id="mission"><h2>Our Mission</h2><p>Music 4 Mental Health uses rhythm, movement, and mentorship to turn stress into structure and survival into growth.</p>
+<div class="cards"><a class="program fitness" href="/programs/#fitness"><i><svg class="gem gem-fitness" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-fitness"/></svg></i><strong>Fitness & Nutrition</strong><span>Strength circuits, conditioning and practical meal planning</span><svg class="gem gem-arrow" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-arrow"/></svg></a><a class="program mind" href="/programs/#mind"><i><svg class="gem gem-mind" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-mind"/></svg></i><strong>Body & Mind</strong><span>Breath ladders, grounding and quiet time</span><svg class="gem gem-arrow" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-arrow"/></svg></a><a class="program music" href="/programs/#music"><i><svg class="gem gem-music" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-music"/></svg></i><strong>Music Therapy-Inspired</strong><span>Guided jams, songwriting and listening practices</span><svg class="gem gem-arrow" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-arrow"/></svg></a><a class="program people" href="/programs/#people"><i><svg class="gem gem-people" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-people"/></svg></i><strong>Mentorship & Community</strong><span>Peer mentors, performance confidence and supportive circles</span><svg class="gem gem-arrow" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-arrow"/></svg></a></div></section>
+<section id="programs"><h2>Programs</h2><p>Start simple. Build momentum. Grow together.</p><div class="tracks"><section><i><svg class="gem gem-music" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-music"/></svg></i><h3>Jam Sessions</h3><p>Follow the tempo, trade rhythms in a call-and-response game or just listen until you’re ready to join in.</p></section><section><i><svg class="gem gem-music" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-music"/></svg></i><h3>Performance Confidence Lab</h3><p>Work through stage nerves one short set at a time. Get feedback from a supportive audience and try again.</p></section><section><i><svg class="gem gem-fitness" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-fitness"/></svg></i><h3>The Iron Room</h3><p>Build strength and conditioning with repeatable workouts, from easy first sessions to extreme circuits.</p></section><section><i><svg class="gem gem-people" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-people"/></svg></i><h3>Youth After-School</h3><p>Kids and teens play rhythm games, learn recording basics and practice bouncing back when a take goes wrong.</p></section><section><i><svg class="gem gem-people" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-people"/></svg></i><h3>Recovery Mentors</h3><p>Meet one-on-one or in a small group with someone who’s walked the path and kept going.</p></section><section><i><svg class="gem gem-grid" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-grid"/></svg></i><h3>Workshops &amp; Events</h3><p>Join a songwriting circle, step up at an open mic, try a fitness clinic or hear a “music as medicine” talk.</p></section></div></section>
+<p><a class="cta " href="/programs/"><i><svg class="gem gem-grid" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-grid"/></svg></i>Explore our programs<svg class="gem gem-arrow" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-arrow"/></svg></a></p>
+<section class="box" id="donate"><h2>Fuel the mission</h2><p>Your support helps cover session space, gear and scholarships.</p><div class="actions"><a class="cta gold" href="https://paypal.me/cj248324" target="_blank" rel="noopener noreferrer"><svg class="gem gem-heart" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-heart"/></svg> Donate via PayPal</a>
+<a class="cta" target="_blank" rel="noopener noreferrer" href="https://paypal.me/cj248324/10">10</a><a class="cta" target="_blank" rel="noopener noreferrer" href="https://paypal.me/cj248324/25">25</a><a class="cta" target="_blank" rel="noopener noreferrer" href="https://paypal.me/cj248324/50">50</a><a class="cta" target="_blank" rel="noopener noreferrer" href="https://paypal.me/cj248324/100">100</a><a class="under" href="https://paypal.me/cj248324" target="_blank" rel="noopener noreferrer">Custom amount</a></div><p><a href="/donate/">More ways to give →</a></p></section>
+<section id="join"><h2>Join the movement</h2><p>Get program updates, events and volunteer opportunities.</p>
+<form class="actions" method="post" action="https://formspree.io/f/mblqjvvy"><label>Email address<input type="email" name="email" autocomplete="email" required></label><input type="hidden" name="_subject" value="New subscriber for M4MH"><input type="hidden" name="source" value="M4MH Site"><button class="cta">Subscribe</button></form></section>
+<section id="contact"><h2>Contact the Foundation</h2><p>Partnerships, space donations, gear, coaching or press. Let’s talk!</p><a href="mailto:music4mentalhealth2015@gmail.com">Music4MentalHealth2015@gmail.com</a></section></main>
+<footer><div class="wrap bar"><b>Music 4 Mental Health Foundation</b><a href="/#mission">Mission</a><a href="/#join">Updates</a><a href="/support/">Get support</a><a href="/join/">Membership</a><a href="/#contact">Contact</a></div><p>Built for the ones who refuse to stay down.</p></footer>
+</body></html>

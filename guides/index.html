@@ -1,9 +1,119 @@
-<!doctype html><html lang="en"><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
-<title>Your first session | Music 4 Mental Health Foundation</title><link rel="stylesheet" href="/portal.css">
-<a href="#main">Skip to content</a><header><a href="/"><img width="60" src="/images/M4MH_Logo.png" alt=""> Music 4 Mental Health Foundation</a></header>
-<nav><a href="/app/">Android app</a><a href="/guides/">Guides</a><a href="/feedback/">Feedback</a><a href="/support/">Support</a><a href="/join/">Account</a></nav>
-<main id="main"><h1 id="account-title">Your first session</h1><h2>Build a drum loop</h2><ol><li>Open Music → Beat Studio. Start with one bar at 100 BPM.</li><li>Tap Kick on 1 and Snare on 2. Select Next and repeat on 3 and 4.</li><li>Tap Loop to listen. Stop, name it and choose Save a copy. Reopen the app to check your save.</li></ol>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Your first session · Music 4 Mental Health Foundation</title><link rel="stylesheet" href="/phoenix.css"><script defer src="/tour.js"></script></head>
+<body><svg xmlns="http://www.w3.org/2000/svg" class="icon-paints" aria-hidden="true" width="0" height="0">
+<defs>
+  <linearGradient id="lagoon" x2=".24" y2="1">
+    <stop stop-color="#defffb"/><stop offset=".32" stop-color="#50f0d7"/><stop offset=".7" stop-color="#02b6b9"/><stop offset="1" stop-color="#007789"/>
+  </linearGradient>
+  <linearGradient id="sun" x2=".18" y2="1">
+    <stop stop-color="#fffcd4"/><stop offset=".3" stop-color="#ffdf64"/><stop offset=".72" stop-color="#ffae13"/><stop offset="1" stop-color="#eb5b0b"/>
+  </linearGradient>
+  <linearGradient id="ember" x2=".35" y2="1">
+    <stop stop-color="#ffdb89"/><stop offset=".33" stop-color="#ff8641"/><stop offset=".77" stop-color="#f1431e"/><stop offset="1" stop-color="#b62419"/>
+  </linearGradient>
+  <radialGradient id="ruby" cx=".3" cy=".15" r=".95">
+    <stop stop-color="#ffba88"/><stop offset=".38" stop-color="#ff5746"/><stop offset=".77" stop-color="#ec1937"/><stop offset="1" stop-color="#a00937"/>
+  </radialGradient>
+  <linearGradient id="pearl" x2=".4" y2="1">
+    <stop stop-color="white"/><stop offset=".5" stop-color="#fff6d4"/><stop offset="1" stop-color="#eca456"/>
+  </linearGradient>
+  <linearGradient id="glass" x2=".4" y2="1">
+    <stop stop-color="#127f96"/><stop offset=".65" stop-color="#004b67"/><stop offset="1" stop-color="#001c33"/>
+  </linearGradient>
+  <g id="heart-shape">
+    <path fill="url(#ruby)" stroke="#9c1531" stroke-width="1.6" d="M24 44C18 40 2 29 2 16A12 12 0 0 1 24 9 12 12 0 0 1 46 16C46 29 30 40 24 44Z"/>
+    <path fill="#ffceac" opacity=".65" d="M5 18Q3 8 14 6Q22 6 24 14Q28 5 35 6Q43 7 44 15Q25 21 5 18"/>
+    <path stroke="white" stroke-width="3.5" fill="none" d="M8 14Q9 10 14 9"/>
+  </g>
+  <symbol id="pf-home" viewBox="0 0 48 48">
+    <path fill="#006171" d="M8 19h32v22q0 4-4 4H12q-4 0-4-4Z"/>
+    <path fill="url(#pearl)" stroke="#aa530c" stroke-width="1.5" d="M8 20 24 6l16 14v19q0 3-3 3H11q-3 0-3-3Z"/>
+    <path fill="url(#sun)" stroke="#99511b" d="M32 6h7v13h-7Z"/>
+    <path fill="url(#ember)" stroke="#983417" stroke-width="1.5" d="M2 20 21 4q3-3 6 0l19 16q2 3-3 6L24 11 5 26Q0 24 2 20"/>
+    <path fill="none" stroke="#fff1ab" stroke-width="2" d="M5 20 23 5h2l16 13"/>
+    <path fill="url(#lagoon)" stroke="#005060" stroke-width="1.8" d="M18 43V31a6 6 0 0 1 12 0v12Z"/>
+    <circle cx="26" cy="35" r="1.6" fill="#003044"/>
+  </symbol>
+  <symbol id="pf-grid" viewBox="0 0 48 48">
+    <g stroke="#004050" stroke-width="1.3">
+      <rect x="2" y="2" width="21" height="21" rx="6" fill="url(#sun)"/>
+      <rect x="25" y="2" width="21" height="21" rx="6" fill="url(#lagoon)"/>
+      <rect x="2" y="25" width="21" height="21" rx="6" fill="url(#lagoon)"/>
+      <rect x="25" y="25" width="21" height="21" rx="6" fill="url(#ember)"/>
+    </g>
+    <path fill="none" stroke="#fff" stroke-width="2.4" opacity=".9" d="M6 10Q6 6 11 6M29 10Q29 6 34 6M6 33Q6 29 11 29M29 33Q29 29 34 29"/>
+  </symbol>
+  <symbol id="pf-phone" viewBox="0 0 48 48">
+    <g transform="rotate(10 24 24)">
+      <rect x="8" y="2" width="32" height="45" rx="7" fill="#007178"/>
+      <rect x="8" y="1" width="31" height="44" rx="7" fill="url(#lagoon)" stroke="#cefff9" stroke-width="1.4"/>
+      <rect x="11" y="4" width="25" height="37" rx="4" fill="url(#glass)"/>
+      <path fill="#ffffff38" d="M11 27V9q0-5 4-5h20Z"/>
+      <path fill="url(#sun)" d="M23 12l10-2v7l-6 1v11c0 8-14 9-14 2 0-4 5-7 10-6Z"/>
+      <path stroke="white" stroke-width="1.8" d="M20 38h7"/>
+    </g>
+  </symbol>
+  <symbol id="pf-mind" viewBox="0 0 48 48">
+    <use href="#heart-shape"/>
+    <path d="M3 23h11l5-7 6 15 5-11 3 3h12" fill="none" stroke="#fffbe5" stroke-width="3.8"/>
+  </symbol>
+  <symbol id="pf-heart" viewBox="0 0 48 48"><use href="#heart-shape"/></symbol>
+  <g id="member-bust">
+    <path fill="url(#lagoon)" stroke="#005465" stroke-width="1.5" d="M2 40Q3 25 19 25T36 40Q36 45 19 45T2 40Z"/>
+    <path fill="none" stroke="#caffff" stroke-width="2.5" d="M6 37Q8 31 14 30"/>
+    <circle cx="19" cy="13" r="11" fill="url(#sun)" stroke="#a45106" stroke-width="1.2"/>
+    <path d="M12 11Q13 6 19 6" fill="none" stroke="white" stroke-width="2.5"/>
+  </g>
+  <symbol id="pf-account" viewBox="0 0 48 48">
+    <use href="#member-bust"/>
+    <circle cx="36" cy="34" r="11" fill="url(#sun)" stroke="#603909" stroke-width="1.4"/>
+    <path d="M36 28v12m-6-6h12" stroke="#003747" stroke-width="4"/>
+  </symbol>
+  <symbol id="pf-people" viewBox="0 0 48 48">
+    <use href="#member-bust" transform="translate(19 6) scale(.8)"/>
+    <use href="#member-bust" transform="translate(0 3) scale(.93)"/>
+  </symbol>
+  <symbol id="pf-music" viewBox="0 0 48 48">
+    <path fill="url(#sun)" stroke="#803600" stroke-width="1.5" d="M14 9 44 2v29c0 10-18 13-18 4 0-6 8-10 13-8V14l-20 5v17c0 11-18 13-18 5 0-7 8-10 13-9Z"/>
+    <path stroke="#fffccd" stroke-width="2" d="M17 11 41 5M5 39l4-3m21-3 4-3"/>
+  </symbol>
+  <symbol id="pf-fitness" viewBox="0 0 48 48">
+    <g transform="rotate(-34 24 24)" stroke="#002c40" stroke-width="1.4">
+      <rect x="1" y="20" width="46" height="8" rx="3" fill="url(#pearl)"/>
+      <rect x="4" y="14" width="7" height="20" rx="3" fill="url(#glass)"/>
+      <rect x="37" y="14" width="7" height="20" rx="3" fill="url(#glass)"/>
+      <rect x="10" y="8" width="9" height="32" rx="4" fill="url(#lagoon)"/>
+      <rect x="29" y="8" width="9" height="32" rx="4" fill="url(#lagoon)"/>
+    </g>
+  </symbol>
+  <symbol id="pf-menu" viewBox="0 0 48 48">
+    <rect x="3" y="5" width="42" height="9" rx="4" fill="url(#sun)"/>
+    <rect x="3" y="20" width="42" height="9" rx="4" fill="url(#lagoon)"/>
+    <rect x="3" y="35" width="42" height="9" rx="4" fill="url(#sun)"/>
+  </symbol>
+  <symbol id="pf-close" viewBox="0 0 48 48">
+    <g transform="rotate(45 24 24)"><rect x="3" y="19" width="42" height="10" rx="5" fill="url(#sun)"/><rect x="19" y="3" width="10" height="42" rx="5" fill="url(#sun)"/></g>
+  </symbol>
+  <symbol id="pf-arrow" viewBox="0 0 48 48">
+    <path fill="currentColor" d="M4 20h25l-9-9 6-6 19 19-19 19-6-6 9-9H4Z"/>
+  </symbol>
+</defs>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap bar">
+<a class="brand" href="/" aria-label="Music 4 Mental Health Foundation home">
+  <span class="crest"><img src="/images/M4MH_Logo2.png" alt=""></span>
+  <span class="lettering"><img src="/images/M4MH_Lettering.PNG" alt="Music 4 Mental Health"><small>Foundation</small></span>
+</a>
+<button class="menu" aria-expanded="false" aria-controls="navigation"><svg class="gem gem-menu" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-menu"/></svg><svg class="gem gem-close" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-close"/></svg><span>Menu</span></button>
+<nav id="navigation" aria-label="Main">
+  <a href="/"><svg class="gem gem-home" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-home"/></svg><span>Home</span></a><a href="/programs/"><svg class="gem gem-grid" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-grid"/></svg><span>Programs</span></a><a href="/app/"><svg class="gem gem-phone" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-phone"/></svg><span>Android app</span></a><a href="/support/"><svg class="gem gem-mind" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-mind"/></svg><span>Support</span></a><a href="/join/"><svg class="gem gem-account" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-account"/></svg><span>Account</span></a>
+  <a href="/donate/" class="give"><svg class="gem gem-heart" aria-hidden="true" viewBox="0 0 48 48"><use href="#pf-heart"/></svg> Donate</a>
+</nav></div></header>
+<main class="wrap" id="main"><section class="box reading"><h1>Your first session</h1><h2>Build a drum loop</h2><ol><li>Open Music → Beat Studio. Start with one bar at 100 BPM.</li><li>Tap Kick on 1 and Snare on 2. Select Next and repeat on 3 and 4.</li><li>Tap Loop to listen. Stop, name it and choose Save a copy. Reopen the app to check your save.</li></ol>
 <h2>Try a change in Riff Studio</h2><p>Use a practice riff. Change a note, tap Undo, then Redo. Save your work before leaving.</p>
-<h2>Check your privacy settings</h2><p>Open Today → Settings → Privacy &amp; data. Full exports can include private entries. Keep them on your device and out of feedback emails.</p></main><footer><a href="/#contact">Contact the Foundation</a></footer></html>
+<h2>Check your privacy settings</h2><p>Open Today → Settings → Privacy &amp; data. Full exports can include private entries. Keep them on your device and out of feedback emails.</p></section></main>
+<footer><div class="wrap bar"><b>Music 4 Mental Health Foundation</b><a href="/#mission">Mission</a><a href="/#join">Updates</a><a href="/support/">Get support</a><a href="/join/">Membership</a><a href="/#contact">Contact</a></div><p>Built for the ones who refuse to stay down.</p></footer>
+</body></html>
