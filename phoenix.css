@@ -159,6 +159,8 @@ dialog::backdrop{background:#002030a6}
 @media(max-width:490px){.cards{grid-template-columns:1fr}.program{padding-left:80px;min-height:102px;padding-right:32px;justify-content:center}.program i{position:absolute;left:16px;top:20px}.program>svg{right:10px;width:17px}.program strong{font-size:1rem}.program span{font-size:.85rem}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.cta:hover,.give:hover,.program:hover,.cta:active,.give:active{transform:none}}
 
+.site-note{padding:7px 5%;text-align:center;font-size:.875rem;color:#16474b;background:#e3f6ef;border-bottom:1px solid #baded5}
+.site-note strong{margin-right:.45em;color:#005458}
 .device .viewport img{margin:0}
 [hidden]{display:none!important}
 main,main>* ,form,label,.hero>*{min-width:0;overflow-wrap:anywhere}
@@ -176,3 +178,37 @@ footer .bar,.actions{flex-wrap:wrap}
 #join form{align-items:center}
 #join label{width:min(100%,24rem)}
 summary{cursor:pointer;font-weight:bold;padding-block:.6rem}
+/* Keep the phoenix taller than the navigation, with comfortable tap targets. */
+header nav{padding:4px;gap:2px;border-radius:18px;box-shadow:inset 0 1px #ffffff45,0 2px #002d36,0 5px 12px #00304016}
+header nav a:not(.give) .gem,header nav .give .gem{width:25px;height:25px}
+header nav .give,header nav .give:hover{min-height:44px;padding:6px 11px;margin:0 2px 1px 4px;gap:4px;box-shadow:inset 0 1px #fff9,0 2px #ad4802}
+@media(min-width:981px){
+ header nav a:not(.give){flex-direction:row;gap:5px;min-width:0;padding:6px clamp(6px,calc(3vw - 24px),14px);border-radius:12px}
+ header nav a{white-space:nowrap}
+}
+@media(max-width:980px){
+ header nav a:not(.give){padding:6px 2px}
+ header .menu .gem{width:24px;height:24px}
+}
+.story{max-width:680px;margin:clamp(32px,6vw,76px) auto;font-size:clamp(1.05rem,1.6vw,1.2rem);line-height:1.75}
+.story p{margin:1.2em 0}
+.story .origin,.story blockquote{font:600 clamp(1.35rem,2.4vw,1.85rem)/1.45 Georgia,serif;color:#00565c}
+.story blockquote{margin:1.3em 0;padding:0 0 0 20px;border-left:4px solid #f5a315}
+.story strong{font:700 1rem system-ui}
+.directory,.examples,.pillars{margin:1.5rem 0 2.5rem}
+.directory{scroll-margin-top:18px}
+.directory strong{font-size:1.17rem}
+.iron h1,.iron .intro{color:white}
+.iron .over .gem{width:36px;height:36px;margin-right:8px}
+.examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.examples h3{font-size:1.35rem}
+@media(min-width:981px){
+ .directory{grid-template-columns:repeat(12,minmax(0,1fr))}
+ .directory a{grid-column:span 3}
+ .directory a:nth-child(n+5){grid-column:span 4}
+}
+@media(max-width:740px){
+ .examples{grid-template-columns:1fr}
+ .iron{gap:16px;padding:20px;grid-template-columns:minmax(0,1fr)}
+ .iron h1{font-size:clamp(1.9rem,8vw,2.4rem)}
+}
